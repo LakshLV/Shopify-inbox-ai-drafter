@@ -1,0 +1,1201 @@
+﻿question_id,product_id,product_title,shopper_first_name,question_text,status,review_flags,draft_reply,source
+Q-001,DSP-003,Baby Bottom Balm,Maya,Hi! I have a serious nut allergy so I really need to know if there is almond oil in this balm. I saw a long latin name on the list and I cant tell if thats almond or not. Thanks so much,NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Maya,
+
+Thanks for your question about the Baby Bottom Balm.
+
+I don't see almond oil in the ingredient list for Baby Bottom Balm.
+
+Full ingredient list for Baby Bottom Balm: Helianthus Annuus (Sunflower) Seed Oil, Zinc Oxide, Cera Alba (Beeswax), Butyrospermum Parkii (Shea) Butter, Avena Sativa (Oat) Kernel Flour, Calendula Officinalis Flower Extract, Tocopherol
+
+The allergen information for Baby Bottom Balm says: ""Contains shea butter and oat.""
+
+That statement does not say whether Baby Bottom Balm is made somewhere with a chance of cross-contamination with almond oil.
+
+[MERCHANT REQUIRED: cross-contamination information for almond oil]
+
+Let us know if there is anything else we can help with.",template
+Q-002,DSP-007,Rose Lip Balm,Jonah,hey is there coconut in the body butter? im trying to avoid coconut for a skin thing so just need a yes or no pls,READY TO REVIEW,,"Hi Jonah,
+
+Thanks for your question about the Rose Lip Balm.
+
+I don't see coconut in the ingredient list for Rose Lip Balm.
+
+Full ingredient list for Rose Lip Balm: Ricinus Communis (Castor) Seed Oil, Cera Alba (Beeswax), Butyrospermum Parkii (Shea) Butter, Rosa Canina (Rosehip) Fruit Oil, Rosa Damascena Flower Oil, Tocopherol, Citronellol, Geraniol
+
+Let us know if there is anything else we can help with.",template
+Q-003,DSP-012,Jojoba Squalane Face Serum,Rosa,How often should I use the cleansing oil if my skin is really dry? Like once a day or can I do it more than that,READY TO REVIEW,,"Hi Rosa,
+
+Thanks for your question about the Jojoba Squalane Face Serum.
+
+Directions for Jojoba Squalane Face Serum: Press 2 to 3 drops into skin morning or night.
+
+Let us know if there is anything else we can help with.",template
+Q-004,DSP-001,Calendula Healing Balm,Lucia,Does the 30ml bottle come in under twenty dollars? Trying to figure out if its worth buying a small trial size before I commit to the bigger one,NEEDS MERCHANT INPUT,,"Hi Lucia,
+
+Thanks for your question about the Calendula Healing Balm.
+
+Calendula Healing Balm is listed at 50 g for $18.00.
+
+I don't see a 30 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 30 ml size of Calendula Healing Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-005,DSP-018,Green Tea Gel Cleanser,Ben,"hey does this hand balm hav lanolin in it? i'm allergic to wool so i need to know before i order, thanks",NEEDS MERCHANT INPUT,"""wool"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Ben,
+
+Thanks for your question about the Green Tea Gel Cleanser.
+
+I don't see lanolin in the ingredient list for Green Tea Gel Cleanser.
+
+I don't see wool in the ingredient list for Green Tea Gel Cleanser.
+
+Full ingredient list for Green Tea Gel Cleanser: Aqua (Water), Sodium C14-16 Olefin Sulfonate, Glycerin, Camellia Sinensis (Green Tea) Leaf Extract, Cucumis Sativus (Cucumber) Fruit Extract, Parfum (Fragrance), Sodium Benzoate
+
+The allergen information for Green Tea Gel Cleanser says: ""Contains fragrance.""
+
+That statement does not say whether Green Tea Gel Cleanser is made somewhere with a chance of cross-contamination with lanolin, wool.
+
+[MERCHANT REQUIRED: cross-contamination information for lanolin, wool]
+
+Let us know if there is anything else we can help with.",template
+Q-006,DSP-022,Whipped Shea Body Butter,Ines,Is this lip balm nut-free? I have a bad tree nut allergy and I need to be sure before I put it on my lips every day,NEEDS MERCHANT INPUT,"Broad allergen term ""nut"": confirm which ingredients count | Allergy question: check every statement before sending","Hi Ines,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+For nuts: the ingredient list for Whipped Shea Body Butter includes Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil.
+
+Full ingredient list for Whipped Shea Body Butter: Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Theobroma Cacao (Cocoa) Seed Butter, Simmondsia Chinensis (Jojoba) Seed Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Tocopherol, Limonene
+
+The allergen information for Whipped Shea Body Butter says: ""Contains coconut oil and shea butter.""
+
+That statement does not say whether Whipped Shea Body Butter is made somewhere with a chance of cross-contamination with nut.
+
+[MERCHANT REQUIRED: cross-contamination information for nut]
+
+Let us know if there is anything else we can help with.",template
+Q-007,DSP-009,Vanilla Honey Lip Balm,Owen,Is there vitamin E in the face serum? I've heard it's good for dry skin and I'd like to see if this one has it,READY TO REVIEW,,"Hi Owen,
+
+Thanks for your question about the Vanilla Honey Lip Balm.
+
+I don't see vitamin E in the ingredient list for Vanilla Honey Lip Balm.
+
+Full ingredient list for Vanilla Honey Lip Balm: Cera Alba (Beeswax), Mel (Honey), Prunus Armeniaca (Apricot) Kernel Oil, Butyrospermum Parkii (Shea) Butter, Vanilla Planifolia Fruit Extract, Tocopherol
+
+About Vanilla Honey Lip Balm: A sweet, cushiony lip balm with raw honey and real vanilla. It stays put through coffee and conversation and leaves lips soft, never sticky.
+
+Let us know if there is anything else we can help with.",template
+Q-008,DSP-015,Hyaluronic Hydration Serum,Chloe,Is the retinol-free cream safe to use while pregnant? My doctor said to check with the seller before I start any new products,READY TO REVIEW,,"Hi Chloe,
+
+Thanks for your question about the Hyaluronic Hydration Serum.
+
+About Hyaluronic Hydration Serum: A bouncy hydrating serum for skin that feels tight after cleansing. Hyaluronic acid and panthenol draw in water and help it stay put.
+
+Let us know if there is anything else we can help with.",template
+Q-009,DSP-004,Calendula Healing Balm Light,Tariq,"hi! i saw the rose balm is sold out on your page. do you know when it will be back in stock? i really wanna order it before the holidays, it's my sister's birthday gift",READY TO REVIEW,,"Hi Tariq,
+
+Thanks for your question about the Calendula Healing Balm Light.
+
+About Calendula Healing Balm Light: The lighter, whipped version of our Calendula Healing Balm. Same calendula infusion with less weight, so it sinks in fast and works on faces and on hands that need to type straight after.
+
+Let us know if there is anything else we can help with.",template
+Q-010,DSP-027,Baby Massage Oil,Freya,"Hey, is the 50ml one the bigger bottle? Like is it the big size compared to the 30ml? And how much is it right now",NEEDS MERCHANT INPUT,,"Hi Freya,
+
+Thanks for your question about the Baby Massage Oil.
+
+Baby Massage Oil is listed at 100 ml for $18.00.
+
+I don't see a 50 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 50 ml size of Baby Massage Oil available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-011,DSP-031,Oat Calming Mask,Sofia,"Does the body scrub have linalool in the fragrance? I'm sensitive to it so I need to know before I order, thanks",READY TO REVIEW,,"Hi Sofia,
+
+Thanks for your question about the Oat Calming Mask.
+
+I don't see fragrance in the ingredient list for Oat Calming Mask.
+
+Full ingredient list for Oat Calming Mask: Aqua (Water), Avena Sativa (Oat) Kernel Flour, Kaolin, Glycerin, Butyrospermum Parkii (Shea) Butter, Allantoin, Bisabolol, Sodium Benzoate
+
+Let us know if there is anything else we can help with.",template
+Q-012,DSP-011,Vitamin C Brightening Serum,Hugo,does the bar soap have any essential oils in it? i have really sensitive skin and my dermatologist said to avoid them,NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Hugo,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+[MERCHANT REQUIRED: which allergen the shopper has (not clear from their message)]
+
+Full ingredient list for Vitamin C Brightening Serum: Aqua (Water), Ascorbic Acid, Glycerin, Ferulic Acid, Tocopherol, Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin
+
+[MERCHANT REQUIRED: allergen / cross-contamination information for Vitamin C Brightening Serum: is it made in a place with a chance of cross-contamination with the shopper's allergen?]
+
+Let us know if there is anything else we can help with.",template
+Q-013,DSP-036,Tinted Mineral Sunscreen SPF 30,Yara,Do you ship to Canada? And if so how long does shipping usually take? Trying to get a gift there by early December,READY TO REVIEW,,"Hi Yara,
+
+Thanks for your question about the Tinted Mineral Sunscreen SPF 30.
+
+Directions for Tinted Mineral Sunscreen SPF 30: Apply as the last skincare step. Reapply at least every 2 hours.
+
+Let us know if there is anything else we can help with.",template
+Q-014,DSP-020,Daily Moisture Cream,Felix,Should i do a patch test first with the new face oil or is it fine to just use it? I have combo skin that gets irritated easily,READY TO REVIEW,,"Hi Felix,
+
+Thanks for your question about the Daily Moisture Cream.
+
+Directions for Daily Moisture Cream: Smooth over face and neck morning and night.
+
+Let us know if there is anything else we can help with.",template
+Q-015,DSP-005,Cracked Heel Balm,Nina,"Hi there, is shea butter in the whipped body balm? My skin loves shea so I'd really like to know before I buy, thanks so much!",READY TO REVIEW,,"Hi Nina,
+
+Thanks for your question about the Cracked Heel Balm.
+
+I don't see shea butter in the ingredient list for Cracked Heel Balm.
+
+Full ingredient list for Cracked Heel Balm: Lanolin, Cera Alba (Beeswax), Urea, Ricinus Communis (Castor) Seed Oil, Glycerin, Mentha Piperita (Peppermint) Oil, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-016,DSP-024,Sensitive Skin Cream,Marta,"Is this balm cruelty free? And is it certified vegan? I only buy from brands that are, so I need to check before I add it to my cart",READY TO REVIEW,,"Hi Marta,
+
+Thanks for your question about the Sensitive Skin Cream.
+
+Full ingredient list for Sensitive Skin Cream: Aqua (Water), Glycerin, Caprylic/Capric Triglyceride, Avena Sativa (Oat) Kernel Extract, Panthenol, Allantoin, Cetearyl Alcohol, Potassium Sorbate
+
+Let us know if there is anything else we can help with.",template
+Q-017,DSP-013,Rosehip Night Serum,Kofi,"hey there, how big is the 100g jar, like is it a big tub or a small pot? also do you do any discount if i buy two at once? thanks!",NEEDS MERCHANT INPUT,,"Hi Kofi,
+
+Thanks for your question about the Rosehip Night Serum.
+
+Rosehip Night Serum is listed at 30 ml for $32.00.
+
+I don't see a 100 g size listed on its product page.
+
+[MERCHANT REQUIRED: is a 100 g size of Rosehip Night Serum available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-018,DSP-002,Arnica Muscle Balm,Amelie,"Hi, does the night balm have any honey in it? My sister is allergic to bees so I'm just checking before I order for her. Thanks!",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Amelie,
+
+Thanks for your question about the Arnica Muscle Balm.
+
+I don't see honey in the ingredient list for Arnica Muscle Balm.
+
+Yes, Arnica Muscle Balm contains bees: its ingredient list includes Cera Alba (Beeswax).
+
+Full ingredient list for Arnica Muscle Balm: Helianthus Annuus (Sunflower) Seed Oil, Cera Alba (Beeswax), Arnica Montana Flower Extract, Menthol, Zingiber Officinale (Ginger) Root Oil, Camphor, Tocopherol, Limonene
+
+The allergen information for Arnica Muscle Balm says: ""Contains menthol and camphor. Patch test before first use.""
+
+That statement does not say whether Arnica Muscle Balm is made somewhere with a chance of cross-contamination with honey, bees.
+
+[MERCHANT REQUIRED: cross-contamination information for honey, bees]
+
+Let us know if there is anything else we can help with.",template
+Q-019,DSP-029,Kaolin Clay Mask,Dev,how many pumps should i use for the body oil at night? and is it ok to use it every day or should i do like every other day? thx,READY TO REVIEW,,"Hi Dev,
+
+Thanks for your question about the Kaolin Clay Mask.
+
+Directions for Kaolin Clay Mask: Spread a thin layer on clean skin. Leave 10 minutes and rinse.
+
+Let us know if there is anything else we can help with.",template
+Q-020,DSP-016,Oat Milk Cleanser,Greta,"Hi, is there coconut oil in the cleansing balm? I'm trying to find one without it for my partner who has issues with coconnut stuff, not sure if it's listed",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Greta,
+
+Thanks for your question about the Oat Milk Cleanser.
+
+I don't see coconut in the ingredient list for Oat Milk Cleanser.
+
+Full ingredient list for Oat Milk Cleanser: Aqua (Water), Avena Sativa (Oat) Kernel Extract, Coco-Glucoside, Glycerin, Cetearyl Alcohol, Sodium Benzoate, Citric Acid
+
+[MERCHANT REQUIRED: allergen / cross-contamination information for Oat Milk Cleanser: is it made in a place with a chance of cross-contamination with coconut?]
+
+Let us know if there is anything else we can help with.",template
+Q-021,DSP-008,Peppermint Lip Balm,Isaac,my jar arrived cracked and some of the balm leaked out in the box. how do i get a refund for it? do i send the jar back or is there a form?,READY TO REVIEW,,"Hi Isaac,
+
+Thanks for your question about the Peppermint Lip Balm.
+
+Directions for Peppermint Lip Balm: Glide over lips as often as needed.
+
+Let us know if there is anything else we can help with.",template
+Q-022,DSP-038,Sport Sunscreen Stick SPF 50,Sadia,"is there aloe in the calming gel? and if so where is it in the list, like is it near the top or down the bottom? i want to know how much is in there",READY TO REVIEW,,"Hi Sadia,
+
+Thanks for your question about the Sport Sunscreen Stick SPF 50.
+
+I don't see aloe in the ingredient list for Sport Sunscreen Stick SPF 50.
+
+Full ingredient list for Sport Sunscreen Stick SPF 50: Zinc Oxide, Cera Alba (Beeswax), Ricinus Communis (Castor) Seed Oil, Cocos Nucifera (Coconut) Oil, Butyrospermum Parkii (Shea) Butter, Tocopherol
+
+Sport Sunscreen Stick SPF 50 is listed at 15 g for $18.00.
+
+Let us know if there is anything else we can help with.",template
+Q-023,DSP-040,Morning Routine Gift Set,Theo,"Is the cream paraben free? I try to avoid parabens so that's pretty important to me, do you have that info anywhere? thanks in advance",NEEDS MERCHANT INPUT,"""paraben"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Theo,
+
+Thanks for your question about the Morning Routine Gift Set.
+
+I don't see paraben in the ingredient list for Morning Routine Gift Set.
+
+Full ingredient list for Morning Routine Gift Set: Aqua (Water), Zinc Oxide, Glycerin, Cetearyl Alcohol, Ascorbic Acid, Caprylic/Capric Triglyceride, Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Glyceryl Stearate, Ferulic Acid, Sodium Hyaluronate, Allantoin, Tocopherol, Phenoxyethanol, Ethylhexylglycerin, Potassium Sorbate
+
+The allergen information for Morning Routine Gift Set says: ""Contains shea butter.""
+
+That statement does not say whether Morning Routine Gift Set is made somewhere with a chance of cross-contamination with paraben.
+
+[MERCHANT REQUIRED: cross-contamination information for paraben]
+
+Let us know if there is anything else we can help with.",template
+Q-024,DSP-006,Lavender Sleep Balm,Elena,hi is the body oil nut free? i have a tree nut allergy so need to be sure. also is the 200ml in stock right now or sold out?,NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Elena,
+
+Thanks for your question about the Lavender Sleep Balm.
+
+I don't see almond in the ingredient list for Lavender Sleep Balm.
+
+Full ingredient list for Lavender Sleep Balm: Simmondsia Chinensis (Jojoba) Seed Oil, Cera Alba (Beeswax), Cocos Nucifera (Coconut) Oil, Lavandula Angustifolia (Lavender) Oil, Parfum (Fragrance), Tocopherol, Linalool
+
+The allergen information for Lavender Sleep Balm says: ""Contains coconut oil and fragrance.""
+
+That statement does not say whether Lavender Sleep Balm is made somewhere with a chance of cross-contamination with almond.
+
+[MERCHANT REQUIRED: cross-contamination information for almond]
+
+Lavender Sleep Balm is listed at 30 g for $20.00.
+
+I don't see a 200 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 200 ml size of Lavender Sleep Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-025,DSP-019,Charcoal Cleansing Bar,Rania,"hey, is there lanolin in this lip balm? i avoid anything made from wool so just checking before i order. thanks x",READY TO REVIEW,,"Hi Rania,
+
+Thanks for your question about the Charcoal Cleansing Bar.
+
+I don't see lanolin in the ingredient list for Charcoal Cleansing Bar.
+
+Full ingredient list for Charcoal Cleansing Bar: Sodium Cocoyl Isethionate, Stearic Acid, Charcoal Powder, Kaolin, Glycerin, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-026,DSP-003,Baby Bottom Balm,Rosa,"hi, does this balm have almond oil in it? I have a nut allergy and I can't risk anything with almonds in it. Sorry if it's a dumb question, I just want to be sure before I order",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Rosa,
+
+Thanks for your question about the Baby Bottom Balm.
+
+I don't see almond oil in the ingredient list for Baby Bottom Balm.
+
+Full ingredient list for Baby Bottom Balm: Helianthus Annuus (Sunflower) Seed Oil, Zinc Oxide, Cera Alba (Beeswax), Butyrospermum Parkii (Shea) Butter, Avena Sativa (Oat) Kernel Flour, Calendula Officinalis Flower Extract, Tocopherol
+
+The allergen information for Baby Bottom Balm says: ""Contains shea butter and oat.""
+
+That statement does not say whether Baby Bottom Balm is made somewhere with a chance of cross-contamination with almond oil.
+
+[MERCHANT REQUIRED: cross-contamination information for almond oil]
+
+Let us know if there is anything else we can help with.",template
+Q-027,DSP-011,Vitamin C Brightening Serum,Jonah,"how long does the 30ml last if i use it every night? like roughly how many weeks per bottle, I'm trying to figure out if it's worth buying",READY TO REVIEW,,"Hi Jonah,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+Directions for Vitamin C Brightening Serum: Apply 3 to 4 drops to clean skin each morning before moisturizer and sunscreen.
+
+Vitamin C Brightening Serum is listed at 30 ml for $36.00.
+
+Let us know if there is anything else we can help with.",template
+Q-028,DSP-022,Whipped Shea Body Butter,Keiko,"is the 50ml jar cheaper if I buy two? or is it the same price per jar either way, just wondering before I add to cart",NEEDS MERCHANT INPUT,,"Hi Keiko,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+Whipped Shea Body Butter is listed at 200 g for $24.00.
+
+I don't see a 50 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 50 ml size of Whipped Shea Body Butter available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-029,DSP-005,Cracked Heel Balm,Felix,"does this have lanolin in it? I react to wool stuff and I'm not sure what lanolin is exactly, so just checking before I buy the tin",READY TO REVIEW,,"Hi Felix,
+
+Thanks for your question about the Cracked Heel Balm.
+
+Yes, Cracked Heel Balm contains lanolin: its ingredient list includes Lanolin.
+
+Full ingredient list for Cracked Heel Balm: Lanolin, Cera Alba (Beeswax), Urea, Ricinus Communis (Castor) Seed Oil, Glycerin, Mentha Piperita (Peppermint) Oil, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-030,DSP-014,Niacinamide Clarifying Serum,Tamsin,"is it safe to use while pregnant? my doctor said to check every product with me first, and I can't find anything about this on the listing",READY TO REVIEW,,"Hi Tamsin,
+
+Thanks for your question about the Niacinamide Clarifying Serum.
+
+About Niacinamide Clarifying Serum: A clear gel serum with niacinamide and zinc for skin that gets shiny by noon. It helps the look of pores and blemishes without drying.
+
+Let us know if there is anything else we can help with.",template
+Q-031,DSP-008,Peppermint Lip Balm,Omar,"coconut in this? I react to coconut so I need to know before I try it. Thanks, the listing wasn't super clear to me",REVIEW,Allergy question: check every statement before sending,"Hi Omar,
+
+Thanks for your question about the Peppermint Lip Balm.
+
+I don't see coconut in the ingredient list for Peppermint Lip Balm.
+
+Full ingredient list for Peppermint Lip Balm: Theobroma Cacao (Cocoa) Seed Butter, Cera Alba (Beeswax), Helianthus Annuus (Sunflower) Seed Oil, Mentha Piperita (Peppermint) Oil, Stevia Rebaudiana Leaf Extract, Tocopherol
+
+The allergen information for Peppermint Lip Balm says: ""Made in a facility that also handles tree nuts and peanuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-032,DSP-027,Baby Massage Oil,Bea,is this actually nut free or was it made near nuts? my daughter has a severe nut allergy so I'm being extra careful with every single product,REVIEW,"Broad allergen term ""nut"": confirm which ingredients count | Allergy question: check every statement before sending","Hi Bea,
+
+Thanks for your question about the Baby Massage Oil.
+
+I don't see any common nut ingredients in the ingredient list for Baby Massage Oil.
+
+Full ingredient list for Baby Massage Oil: Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Calendula Officinalis Flower Extract, Chamomilla Recutita (Matricaria) Flower Extract, Squalane, Tocopherol
+
+The allergen information for Baby Massage Oil says: ""Fragrance-free. Made in a facility that also handles tree nuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-033,DSP-019,Charcoal Cleansing Bar,Lucia,"got vitamin E in it? trying to avoid it because it sometimes breaks me out, and I'm not sure if the name on the label is the same thing",READY TO REVIEW,,"Hi Lucia,
+
+Thanks for your question about the Charcoal Cleansing Bar.
+
+I don't see vitamin E in the ingredient list for Charcoal Cleansing Bar.
+
+Full ingredient list for Charcoal Cleansing Bar: Sodium Cocoyl Isethionate, Stearic Acid, Charcoal Powder, Kaolin, Glycerin, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-034,DSP-031,Oat Calming Mask,Ines,hi there i was wondering can i use this on my lips and under my eyes? my lips are really dry lately and the skin under my eyes is so thin lol,READY TO REVIEW,,"Hi Ines,
+
+Thanks for your question about the Oat Calming Mask.
+
+Directions for Oat Calming Mask: Apply a thick layer and leave 10 minutes. Rinse with cool water.
+
+About Oat Calming Mask: A soft cream mask with colloidal oat and shea for red, wind-chapped skin. It soothes in ten minutes.
+
+Let us know if there is anything else we can help with.",template
+Q-035,DSP-002,Arnica Muscle Balm,Dmitri,how big is the 30ml bottle and what does it cost? trying to figure out if its worth it for a gift for my sister who loves balms,NEEDS MERCHANT INPUT,,"Hi Dmitri,
+
+Thanks for your question about the Arnica Muscle Balm.
+
+Arnica Muscle Balm is listed at 60 g for $22.00.
+
+I don't see a 30 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 30 ml size of Arnica Muscle Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-036,DSP-036,Tinted Mineral Sunscreen SPF 30,Hollie,hey is the lavender balm back in stock yet? i checked last week and it was sold out. i really want it before my sister's birthday in december,READY TO REVIEW,,"Hi Hollie,
+
+Thanks for your question about the Tinted Mineral Sunscreen SPF 30.
+
+About Tinted Mineral Sunscreen SPF 30: A universal light tint over zinc and titanium that evens skin and skips the white cast. Broad spectrum SPF 30.
+
+Let us know if there is anything else we can help with.",template
+Q-037,DSP-040,Morning Routine Gift Set,Sami,is there linalool in the fragrance blend? i get headaches from certain essential oils and linalool is one of the ones my doctor mentioned so i just want to be sure,READY TO REVIEW,,"Hi Sami,
+
+Thanks for your question about the Morning Routine Gift Set.
+
+I don't see fragrance in the ingredient list for Morning Routine Gift Set.
+
+Full ingredient list for Morning Routine Gift Set: Aqua (Water), Zinc Oxide, Glycerin, Cetearyl Alcohol, Ascorbic Acid, Caprylic/Capric Triglyceride, Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Glyceryl Stearate, Ferulic Acid, Sodium Hyaluronate, Allantoin, Tocopherol, Phenoxyethanol, Ethylhexylglycerin, Potassium Sorbate
+
+Let us know if there is anything else we can help with.",template
+Q-038,DSP-011,Vitamin C Brightening Serum,Ruth,shea butter in here? not sure what butyrospermum means on the label. i just know shea is something i react well to so i'd love to know if its in there,READY TO REVIEW,,"Hi Ruth,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+I don't see shea butter in the ingredient list for Vitamin C Brightening Serum.
+
+Full ingredient list for Vitamin C Brightening Serum: Aqua (Water), Ascorbic Acid, Glycerin, Ferulic Acid, Tocopherol, Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin
+
+Let us know if there is anything else we can help with.",template
+Q-039,DSP-022,Whipped Shea Body Butter,Wen,is beeswax in this and is it vegan? i'm trying to stick to vegan products for my skin care routine and i'm not sure if the wax in balms counts,READY TO REVIEW,,"Hi Wen,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+I don't see beeswax in the ingredient list for Whipped Shea Body Butter.
+
+Full ingredient list for Whipped Shea Body Butter: Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Theobroma Cacao (Cocoa) Seed Butter, Simmondsia Chinensis (Jojoba) Seed Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Tocopherol, Limonene
+
+Let us know if there is anything else we can help with.",template
+Q-040,DSP-005,Cracked Heel Balm,Nkechi,is this fragrance free? my skin hates perfume and i react to almost every scented lotion i've tried so i'm really careful about what i buy now,NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Nkechi,
+
+Thanks for your question about the Cracked Heel Balm.
+
+I don't see fragrance in the ingredient list for Cracked Heel Balm.
+
+Full ingredient list for Cracked Heel Balm: Lanolin, Cera Alba (Beeswax), Urea, Ricinus Communis (Castor) Seed Oil, Glycerin, Mentha Piperita (Peppermint) Oil, Tocopherol
+
+The allergen information for Cracked Heel Balm says: ""Contains lanolin (from sheep's wool).""
+
+That statement does not say whether Cracked Heel Balm is made somewhere with a chance of cross-contamination with fragrance.
+
+[MERCHANT REQUIRED: cross-contamination information for fragrance]
+
+Let us know if there is anything else we can help with.",template
+Q-041,DSP-014,Niacinamide Clarifying Serum,Pieter,do you ship to norway and how long does it take? i'm ordering for my mum over there and she's been waiting ages for a new balm so timing matters a lot,NEEDS MERCHANT INPUT,,"Hi Pieter,
+
+Thanks for your question about the Niacinamide Clarifying Serum.
+
+Directions for Niacinamide Clarifying Serum: Apply a few drops to clean skin morning and night.
+
+[MERCHANT REQUIRED: recommended age range for Niacinamide Clarifying Serum (not on the product page)]
+
+Let us know if there is anything else we can help with.",template
+Q-042,DSP-008,Peppermint Lip Balm,Anouk,"hi! i'm looking at this one but i have a serious almond allergy so i need to be sure. its nut free right? the label thing confused me, any nuts in it at all?",REVIEW,Allergy question: check every statement before sending,"Hi Anouk,
+
+Thanks for your question about the Peppermint Lip Balm.
+
+I don't see almond in the ingredient list for Peppermint Lip Balm.
+
+Full ingredient list for Peppermint Lip Balm: Theobroma Cacao (Cocoa) Seed Butter, Cera Alba (Beeswax), Helianthus Annuus (Sunflower) Seed Oil, Mentha Piperita (Peppermint) Oil, Stevia Rebaudiana Leaf Extract, Tocopherol
+
+The allergen information for Peppermint Lip Balm says: ""Made in a facility that also handles tree nuts and peanuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-043,DSP-027,Baby Massage Oil,Gideon,"hey quick q, what size is the tub and how much is it? trying to figure out if it's worth it for a gift for my sister lol",READY TO REVIEW,,"Hi Gideon,
+
+Thanks for your question about the Baby Massage Oil.
+
+Baby Massage Oil is listed at 100 ml for $18.00.
+
+Let us know if there is anything else we can help with.",template
+Q-044,DSP-019,Charcoal Cleansing Bar,Mireille,ok so do i rinse it off or leave it on after? i'm using it on my hands at night and not sure if i'm supposed to wash it off first,READY TO REVIEW,,"Hi Mireille,
+
+Thanks for your question about the Charcoal Cleansing Bar.
+
+Directions for Charcoal Cleansing Bar: Wet the bar and lather in your hands. Rinse well and let the bar dry between uses.
+
+Let us know if there is anything else we can help with.",template
+Q-045,DSP-031,Oat Calming Mask,Callum,"hi is this paraben free? just want to be sure before i order, i've been trying to avoid parabens for my skin lately",READY TO REVIEW,,"Hi Callum,
+
+Thanks for your question about the Oat Calming Mask.
+
+Full ingredient list for Oat Calming Mask: Aqua (Water), Avena Sativa (Oat) Kernel Flour, Kaolin, Glycerin, Butyrospermum Parkii (Shea) Butter, Allantoin, Bisabolol, Sodium Benzoate
+
+Let us know if there is anything else we can help with.",template
+Q-046,DSP-036,Tinted Mineral Sunscreen SPF 30,Isla,does it have vit e tocopherol in it? my dermatologist said to look for vitamin E in anything i put on my face. thanks!,READY TO REVIEW,,"Hi Isla,
+
+Thanks for your question about the Tinted Mineral Sunscreen SPF 30.
+
+I don't see vitamin E in the ingredient list for Tinted Mineral Sunscreen SPF 30.
+
+Full ingredient list for Tinted Mineral Sunscreen SPF 30: Zinc Oxide, Titanium Dioxide, Aqua (Water), Squalane, Iron Oxides, Glycerin, Phenoxyethanol
+
+Let us know if there is anything else we can help with.",template
+Q-047,DSP-002,Arnica Muscle Balm,Lars,"hi, is this cruelty free or tested on animals? i only buy from brands that don't test on animals so just checking before i buy",READY TO REVIEW,,"Hi Lars,
+
+Thanks for your question about the Arnica Muscle Balm.
+
+About Arnica Muscle Balm: A warming balm for tired shoulders, calves and feet. Arnica and ginger sit in a firm beeswax base with a cooling hit of menthol that fades into gentle warmth. Massage it in after a run or a long shift.
+
+Let us know if there is anything else we can help with.",template
+Q-048,DSP-040,Morning Routine Gift Set,Ayo,if it doesnt suit me can i return it for refund? i've never tried this kind of balm before so not sure i'll like the texture,READY TO REVIEW,,"Hi Ayo,
+
+Thanks for your question about the Morning Routine Gift Set.
+
+About Morning Routine Gift Set: A three-step morning routine in travel sizes. Cleanse, brighten and protect, all in one zip pouch that fits a carry-on.
+
+Let us know if there is anything else we can help with.",template
+Q-049,DSP-022,Whipped Shea Body Butter,Mina,"is there coconut oil in this one? i'm trying to find something with coconut oil in it for my dry elbows, if it doesn't have it i'll pass",READY TO REVIEW,,"Hi Mina,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+Yes, Whipped Shea Body Butter contains coconut oil: its ingredient list includes Cocos Nucifera (Coconut) Oil.
+
+Full ingredient list for Whipped Shea Body Butter: Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Theobroma Cacao (Cocoa) Seed Butter, Simmondsia Chinensis (Jojoba) Seed Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Tocopherol, Limonene
+
+Let us know if there is anything else we can help with.",template
+Q-050,DSP-011,Vitamin C Brightening Serum,Sota,"hi, do you sell a refill pouch for this one? and is the refill actually cheaper than buying the tin again? trying to cut down on plastic waste",READY TO REVIEW,,"Hi Sota,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+Vitamin C Brightening Serum is listed at 30 ml for $36.00.
+
+Let us know if there is anything else we can help with.",template
+Q-051,DSP-004,Calendula Healing Balm Light,Maya,Hi! I'm looking at the balm and I'm pretty sure I react to coconut so before I buy can you tell me if there's any coconut oil in this one? Thanks so much,READY TO REVIEW,,"Hi Maya,
+
+Thanks for your question about the Calendula Healing Balm Light.
+
+I don't see coconut oil in the ingredient list for Calendula Healing Balm Light.
+
+Full ingredient list for Calendula Healing Balm Light: Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Cera Alba (Beeswax), Calendula Officinalis Flower Extract, Bisabolol, Tocopherol (Vitamin E)
+
+Let us know if there is anything else we can help with.",template
+Q-052,DSP-011,Vitamin C Brightening Serum,Jonah,hey quick q how big is the jar and about how much is it? trying to figure out if its worth it for just me I only need something small,READY TO REVIEW,,"Hi Jonah,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+Vitamin C Brightening Serum is listed at 30 ml for $36.00.
+
+Let us know if there is anything else we can help with.",template
+Q-053,DSP-022,Whipped Shea Body Butter,Rosa,Is this balm nut-free? I have a serious nut allergy and I saw you guys make stuff near nuts. Do you have a nut-free guarantee on this one?,NEEDS MERCHANT INPUT,"Broad allergen term ""nut"": confirm which ingredients count | Allergy question: check every statement before sending","Hi Rosa,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+For nuts: the ingredient list for Whipped Shea Body Butter includes Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil.
+
+Full ingredient list for Whipped Shea Body Butter: Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Theobroma Cacao (Cocoa) Seed Butter, Simmondsia Chinensis (Jojoba) Seed Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Tocopherol, Limonene
+
+The allergen information for Whipped Shea Body Butter says: ""Contains coconut oil and shea butter.""
+
+That statement does not say whether Whipped Shea Body Butter is made somewhere with a chance of cross-contamination with nut.
+
+[MERCHANT REQUIRED: cross-contamination information for nut]
+
+Let us know if there is anything else we can help with.",template
+Q-054,DSP-007,Rose Lip Balm,Ivy,hi im pregnant and wondering if this cream is safe to use while pregnant? i dont want to risk anything so any info helps,READY TO REVIEW,,"Hi Ivy,
+
+Thanks for your question about the Rose Lip Balm.
+
+About Rose Lip Balm: A sheer, softly scented lip balm with rosehip oil and a hint of rose. It leaves a light sheen with no color and keeps lips comfortable through cold mornings. A favorite stocking stuffer.
+
+Let us know if there is anything else we can help with.",template
+Q-055,DSP-015,Hyaluronic Hydration Serum,Lucia,how often should i put this on? like once a day or twice? and is it better in the morning or at night thanks!,READY TO REVIEW,,"Hi Lucia,
+
+Thanks for your question about the Hyaluronic Hydration Serum.
+
+Directions for Hyaluronic Hydration Serum: Apply to damp skin and follow with moisturizer.
+
+Let us know if there is anything else we can help with.",template
+Q-056,DSP-029,Kaolin Clay Mask,Ben,does the serum have vitamin E in it? my skin care friend said vitamin E is good for dry patches but I can't find it on the label I'm looking at,READY TO REVIEW,,"Hi Ben,
+
+Thanks for your question about the Kaolin Clay Mask.
+
+I don't see vitamin E in the ingredient list for Kaolin Clay Mask.
+
+Full ingredient list for Kaolin Clay Mask: Kaolin, Aqua (Water), Bentonite, Glycerin, Aloe Barbadensis Leaf Juice, Salix Alba (Willow) Bark Extract, Phenoxyethanol
+
+About Kaolin Clay Mask: A creamy clay mask with kaolin and willow bark that soaks up excess oil. Skin feels clean and calm without the tight feeling.
+
+Let us know if there is anything else we can help with.",template
+Q-057,DSP-031,Oat Calming Mask,Sofia,I really want the lavender scrub but it says sold out. Do you know when it'll be back in stock? I'd love to get it before the holidays if possible,READY TO REVIEW,,"Hi Sofia,
+
+Thanks for your question about the Oat Calming Mask.
+
+About Oat Calming Mask: A soft cream mask with colloidal oat and shea for red, wind-chapped skin. It soothes in ten minutes.
+
+Let us know if there is anything else we can help with.",template
+Q-058,DSP-018,Green Tea Gel Cleanser,Kenji,does this balm hav lanolin in it im allergic to wool and lanolin makes me break out so need to know b4 i order,NEEDS MERCHANT INPUT,"""wool"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Kenji,
+
+Thanks for your question about the Green Tea Gel Cleanser.
+
+I don't see lanolin in the ingredient list for Green Tea Gel Cleanser.
+
+I don't see wool in the ingredient list for Green Tea Gel Cleanser.
+
+Full ingredient list for Green Tea Gel Cleanser: Aqua (Water), Sodium C14-16 Olefin Sulfonate, Glycerin, Camellia Sinensis (Green Tea) Leaf Extract, Cucumis Sativus (Cucumber) Fruit Extract, Parfum (Fragrance), Sodium Benzoate
+
+The allergen information for Green Tea Gel Cleanser says: ""Contains fragrance.""
+
+That statement does not say whether Green Tea Gel Cleanser is made somewhere with a chance of cross-contamination with lanolin, wool.
+
+[MERCHANT REQUIRED: cross-contamination information for lanolin, wool]
+
+Let us know if there is anything else we can help with.",template
+Q-059,DSP-003,Baby Bottom Balm,Amara,"Hi, I'm really sensitive to fragrance and I've read linalool can irritate skin. Does this one actually contain linalool? The listing just says parfum and I'd rather not guess lol",NEEDS MERCHANT INPUT,"""linalool"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Amara,
+
+Thanks for your question about the Baby Bottom Balm.
+
+I don't see linalool in the ingredient list for Baby Bottom Balm.
+
+I don't see fragrance in the ingredient list for Baby Bottom Balm.
+
+Full ingredient list for Baby Bottom Balm: Helianthus Annuus (Sunflower) Seed Oil, Zinc Oxide, Cera Alba (Beeswax), Butyrospermum Parkii (Shea) Butter, Avena Sativa (Oat) Kernel Flour, Calendula Officinalis Flower Extract, Tocopherol
+
+The allergen information for Baby Bottom Balm says: ""Contains shea butter and oat.""
+
+That statement does not say whether Baby Bottom Balm is made somewhere with a chance of cross-contamination with linalool, fragrance.
+
+[MERCHANT REQUIRED: cross-contamination information for linalool, fragrance]
+
+Let us know if there is anything else we can help with.",template
+Q-060,DSP-009,Vanilla Honey Lip Balm,Felix,"hey how much is the 50ml one? and do you do a smaller travel size too, i only want to try it first before committing to the big bottle",NEEDS MERCHANT INPUT,,"Hi Felix,
+
+Thanks for your question about the Vanilla Honey Lip Balm.
+
+Vanilla Honey Lip Balm is listed at 4.5 g for $10.00.
+
+I don't see a 50 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 50 ml size of Vanilla Honey Lip Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-061,DSP-012,Jojoba Squalane Face Serum,Chloe,"I have a serious nut allergy so I need to know, is there almond in this body oil? Please be honest, my daughter is the one who would be using it and I can't risk it",REVIEW,Allergy question: check every statement before sending,"Hi Chloe,
+
+Thanks for your question about the Jojoba Squalane Face Serum.
+
+I don't see almond in the ingredient list for Jojoba Squalane Face Serum.
+
+Full ingredient list for Jojoba Squalane Face Serum: Squalane, Simmondsia Chinensis (Jojoba) Seed Oil, Bakuchiol, Bisabolol, Tocopherol (Vitamin E), Ascorbyl Palmitate
+
+The allergen information for Jojoba Squalane Face Serum says: ""Made in a facility that also handles tree nuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-062,DSP-025,Sweet Almond Body Oil,Elif,"is this brand cruelty free and vegan certified? i only buy from certified brands now and i dont see any logo on the page, just wondering before i order",READY TO REVIEW,,"Hi Elif,
+
+Thanks for your question about the Sweet Almond Body Oil.
+
+Full ingredient list for Sweet Almond Body Oil: Prunus Amygdalus Dulcis (Sweet Almond) Oil, Helianthus Annuus (Sunflower) Seed Oil, Vitis Vinifera (Grape) Seed Oil, Calendula Officinalis Flower Extract, Tocopherol, Rosmarinus Officinalis (Rosemary) Leaf Extract
+
+Let us know if there is anything else we can help with.",template
+Q-063,DSP-036,Tinted Mineral Sunscreen SPF 30,Owen,Do I need to patch test before first use or can I just put it on my face straight away? My skin is kind of reactive. Thanks,READY TO REVIEW,,"Hi Owen,
+
+Thanks for your question about the Tinted Mineral Sunscreen SPF 30.
+
+Directions for Tinted Mineral Sunscreen SPF 30: Apply as the last skincare step. Reapply at least every 2 hours.
+
+Let us know if there is anything else we can help with.",template
+Q-064,DSP-004,Calendula Healing Balm Light,Dana,"hey does this balm have beeswax in it? i always check the label for beeswax because my skin reacts to some wax based stuff, so just wondering if its in there",READY TO REVIEW,,"Hi Dana,
+
+Thanks for your question about the Calendula Healing Balm Light.
+
+Yes, Calendula Healing Balm Light contains beeswax: its ingredient list includes Cera Alba (Beeswax).
+
+Full ingredient list for Calendula Healing Balm Light: Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Cera Alba (Beeswax), Calendula Officinalis Flower Extract, Bisabolol, Tocopherol (Vitamin E)
+
+Let us know if there is anything else we can help with.",template
+Q-065,DSP-002,Arnica Muscle Balm,Hugo,"how long does the 30ml last if i use it every night? i put it on my face and neck so i go through stuff fast, just trying to plan when to reorder",NEEDS MERCHANT INPUT,,"Hi Hugo,
+
+Thanks for your question about the Arnica Muscle Balm.
+
+Directions for Arnica Muscle Balm: Massage a pea-sized amount into tired muscles. Wash hands after use and keep away from eyes.
+
+Arnica Muscle Balm is listed at 60 g for $22.00.
+
+I don't see a 30 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 30 ml size of Arnica Muscle Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-066,DSP-027,Baby Massage Oil,Aylin,"is shea butter in the lip balm? i saw shea on another brand and i really like it, want to check if this one has it too before i buy",READY TO REVIEW,,"Hi Aylin,
+
+Thanks for your question about the Baby Massage Oil.
+
+I don't see shea butter in the ingredient list for Baby Massage Oil.
+
+Full ingredient list for Baby Massage Oil: Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Calendula Officinalis Flower Extract, Chamomilla Recutita (Matricaria) Flower Extract, Squalane, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-067,DSP-014,Niacinamide Clarifying Serum,Theo,"Hi, I'm allergic to coconut and I'm looking at the gentle cleanser. Is there any coconut in it at all? Even the oil derivatives? I got badly hives last time from a shampoo with coconut in it so I really need to know before I buy.",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Theo,
+
+Thanks for your question about the Niacinamide Clarifying Serum.
+
+I don't see coconut in the ingredient list for Niacinamide Clarifying Serum.
+
+Full ingredient list for Niacinamide Clarifying Serum: Aqua (Water), Niacinamide, Zinc PCA, Glycerin, Pentylene Glycol, Xanthan Gum, Phenoxyethanol
+
+The allergen information for Niacinamide Clarifying Serum says: ""Free from fragrance and essential oils.""
+
+That statement does not say whether Niacinamide Clarifying Serum is made somewhere with a chance of cross-contamination with coconut.
+
+[MERCHANT REQUIRED: cross-contamination information for coconut]
+
+Let us know if there is anything else we can help with.",template
+Q-068,DSP-033,Witch Hazel Toner,Grace,hey what's the price on the 100ml bottle? just want to know before i decide between that and the small one,NEEDS MERCHANT INPUT,,"Hi Grace,
+
+Thanks for your question about the Witch Hazel Toner.
+
+Witch Hazel Toner is listed at 200 ml for $15.00.
+
+I don't see a 100 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 100 ml size of Witch Hazel Toner available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-069,DSP-021,Ceramide Barrier Cream,Nour,If I buy the balm and it irritates my skin can I send it back for a refund? I have sensitive skin and dont want to waste money on something that stings,READY TO REVIEW,,"Hi Nour,
+
+Thanks for your question about the Ceramide Barrier Cream.
+
+About Ceramide Barrier Cream: A rich cream with ceramides and cholesterol for skin that stings or feels raw in cold weather. Unscented.
+
+Let us know if there is anything else we can help with.",template
+Q-070,DSP-008,Peppermint Lip Balm,Leon,"does the eye cream have vitamin E in it? I've heard it helps with dark circles and I'm trying to find something with it, also is it safe under makeup?",READY TO REVIEW,,"Hi Leon,
+
+Thanks for your question about the Peppermint Lip Balm.
+
+I don't see vitamin E in the ingredient list for Peppermint Lip Balm.
+
+Full ingredient list for Peppermint Lip Balm: Theobroma Cacao (Cocoa) Seed Butter, Cera Alba (Beeswax), Helianthus Annuus (Sunflower) Seed Oil, Mentha Piperita (Peppermint) Oil, Stevia Rebaudiana Leaf Extract, Tocopherol
+
+About Peppermint Lip Balm: Our classic everyday lip balm with a cool peppermint tingle. Cocoa butter and beeswax seal in moisture. Buy one for every bag, desk drawer and car door pocket.
+
+Let us know if there is anything else we can help with.",template
+Q-071,DSP-019,Charcoal Cleansing Bar,Mei,Hi! Does this lotion have any parabens in it? I'm trying to avoid them for my daughter's eczema. Thanks,READY TO REVIEW,,"Hi Mei,
+
+Thanks for your question about the Charcoal Cleansing Bar.
+
+I don't see parabens in the ingredient list for Charcoal Cleansing Bar.
+
+Full ingredient list for Charcoal Cleansing Bar: Sodium Cocoyl Isethionate, Stearic Acid, Charcoal Powder, Kaolin, Glycerin, Melaleuca Alternifolia (Tea Tree) Leaf Oil, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-072,DSP-040,Morning Routine Gift Set,Ravi,is there retinol in the night cream and if so how much? I'm pregnant so I'm not sure if I can use it anyway lol,READY TO REVIEW,,"Hi Ravi,
+
+Thanks for your question about the Morning Routine Gift Set.
+
+I don't see retinol in the ingredient list for Morning Routine Gift Set.
+
+Full ingredient list for Morning Routine Gift Set: Aqua (Water), Zinc Oxide, Glycerin, Cetearyl Alcohol, Ascorbic Acid, Caprylic/Capric Triglyceride, Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Glyceryl Stearate, Ferulic Acid, Sodium Hyaluronate, Allantoin, Tocopherol, Phenoxyethanol, Ethylhexylglycerin, Potassium Sorbate
+
+Morning Routine Gift Set is listed at Gentle Cream Cleanser 50 ml + Vitamin C Brightening Serum 15 ml + Mineral Daily Sunscreen SPF 30 30 ml for $48.00.
+
+Let us know if there is anything else we can help with.",template
+Q-073,DSP-010,Tinted Berry Lip Balm,Ana,Quick q — do I put this serum on before or after my moisturiser? I've never used a serum before so just want to get the order right,READY TO REVIEW,,"Hi Ana,
+
+Thanks for your question about the Tinted Berry Lip Balm.
+
+Directions for Tinted Berry Lip Balm: Swipe onto bare lips. Layer for deeper color.
+
+Let us know if there is anything else we can help with.",template
+Q-074,DSP-024,Sensitive Skin Cream,Blake,"Hi, is this scrub nut-free? I have a severe tree nut allergy and the product description doesn't say much. Do you guys make it in a facility that also handles nuts? Please let me know asap",NEEDS MERCHANT INPUT,"Broad allergen term ""nut"": confirm which ingredients count | Allergy question: check every statement before sending","Hi Blake,
+
+Thanks for your question about the Sensitive Skin Cream.
+
+I don't see any common nut ingredients in the ingredient list for Sensitive Skin Cream.
+
+Full ingredient list for Sensitive Skin Cream: Aqua (Water), Glycerin, Caprylic/Capric Triglyceride, Avena Sativa (Oat) Kernel Extract, Panthenol, Allantoin, Cetearyl Alcohol, Potassium Sorbate
+
+[MERCHANT REQUIRED: allergen / cross-contamination information for Sensitive Skin Cream: is it made in a place with a chance of cross-contamination with nut?]
+
+Let us know if there is anything else we can help with.",template
+Q-075,DSP-006,Lavender Sleep Balm,Yuki,"hi, does this hand cream have argan oil in it? I'm looking for something with argan for my really dry hands, thanks!",READY TO REVIEW,,"Hi Yuki,
+
+Thanks for your question about the Lavender Sleep Balm.
+
+I don't see argan oil in the ingredient list for Lavender Sleep Balm.
+
+Full ingredient list for Lavender Sleep Balm: Simmondsia Chinensis (Jojoba) Seed Oil, Cera Alba (Beeswax), Cocos Nucifera (Coconut) Oil, Lavandula Angustifolia (Lavender) Oil, Parfum (Fragrance), Tocopherol, Linalool
+
+Let us know if there is anything else we can help with.",template
+Q-076,DSP-004,Calendula Healing Balm Light,Celine,Hi! Does the DSP-004 balm have beeswax in it? I'm vegan so I need to know before I order. Thanks,READY TO REVIEW,,"Hi Celine,
+
+Thanks for your question about the Calendula Healing Balm Light.
+
+Yes, Calendula Healing Balm Light contains beeswax: its ingredient list includes Cera Alba (Beeswax).
+
+Full ingredient list for Calendula Healing Balm Light: Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Cera Alba (Beeswax), Calendula Officinalis Flower Extract, Bisabolol, Tocopherol (Vitamin E)
+
+Let us know if there is anything else we can help with.",template
+Q-077,DSP-012,Jojoba Squalane Face Serum,Ben,"is the DSP-012 balm nut free?? my son has a serious peanut allergy and the label didn't say much, does it touch peanuts in the factory at all",REVIEW,Allergy question: check every statement before sending,"Hi Ben,
+
+Thanks for your question about the Jojoba Squalane Face Serum.
+
+I don't see peanut in the ingredient list for Jojoba Squalane Face Serum.
+
+Full ingredient list for Jojoba Squalane Face Serum: Squalane, Simmondsia Chinensis (Jojoba) Seed Oil, Bakuchiol, Bisabolol, Tocopherol (Vitamin E), Ascorbyl Palmitate
+
+The allergen information for Jojoba Squalane Face Serum says: ""Made in a facility that also handles tree nuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-078,DSP-022,Whipped Shea Body Butter,Odette,How often can I put this on my cracked heels? Like once a day or more? They're really dry and I want to use it at night,READY TO REVIEW,,"Hi Odette,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+Directions for Whipped Shea Body Butter: Massage into skin after bathing. Store below 75 F to keep it whipped.
+
+Let us know if there is anything else we can help with.",template
+Q-079,DSP-007,Rose Lip Balm,Farah,What does the 30ml bottle cost in dollars? Is shipping included or extra,NEEDS MERCHANT INPUT,,"Hi Farah,
+
+Thanks for your question about the Rose Lip Balm.
+
+Rose Lip Balm is listed at 4.5 g for $9.00.
+
+I don't see a 30 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 30 ml size of Rose Lip Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-080,DSP-015,Hyaluronic Hydration Serum,Kofi,Hey does this scent have linalool in it? I react to it in other stuff so just want to be sure before buying. Thx,REVIEW,Allergy question: check every statement before sending,"Hi Kofi,
+
+Thanks for your question about the Hyaluronic Hydration Serum.
+
+I don't see fragrance in the ingredient list for Hyaluronic Hydration Serum.
+
+Full ingredient list for Hyaluronic Hydration Serum: Aqua (Water), Sodium Hyaluronate, Glycerin, Panthenol (Provitamin B5), Allantoin, Aloe Barbadensis Leaf Juice, Phenoxyethanol
+
+The allergen information for Hyaluronic Hydration Serum says: ""Made in a facility that also handles tree nuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-081,DSP-031,Oat Calming Mask,Imogen,does this serum have vitamin E in it or is it something else? trying to find a product with vit E for my skin,READY TO REVIEW,,"Hi Imogen,
+
+Thanks for your question about the Oat Calming Mask.
+
+I don't see vitamin E in the ingredient list for Oat Calming Mask.
+
+Full ingredient list for Oat Calming Mask: Aqua (Water), Avena Sativa (Oat) Kernel Flour, Kaolin, Glycerin, Butyrospermum Parkii (Shea) Butter, Allantoin, Bisabolol, Sodium Benzoate
+
+Let us know if there is anything else we can help with.",template
+Q-082,DSP-009,Vanilla Honey Lip Balm,Pedro,Is this safe to use while pregnant? My doctor said to check with the brand about balms before I start using anything new,READY TO REVIEW,,"Hi Pedro,
+
+Thanks for your question about the Vanilla Honey Lip Balm.
+
+About Vanilla Honey Lip Balm: A sweet, cushiony lip balm with raw honey and real vanilla. It stays put through coffee and conversation and leaves lips soft, never sticky.
+
+Let us know if there is anything else we can help with.",template
+Q-083,DSP-001,Calendula Healing Balm,Yuki,"Hi Yuki here, does this balm have coconut oil in it? I'm allergic to coconut so I have to be careful with this one",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Yuki,
+
+Thanks for your question about the Calendula Healing Balm.
+
+I don't see coconut oil in the ingredient list for Calendula Healing Balm.
+
+Full ingredient list for Calendula Healing Balm: Butyrospermum Parkii (Shea) Butter, Prunus Amygdalus Dulcis Oil, Cera Alba (Beeswax), Calendula Officinalis Flower Extract, Helianthus Annuus (Sunflower) Seed Oil, Tocopherol
+
+[MERCHANT REQUIRED: allergen / cross-contamination information for Calendula Healing Balm: is it made in a place with a chance of cross-contamination with coconut oil?]
+
+Let us know if there is anything else we can help with.",template
+Q-084,DSP-018,Green Tea Gel Cleanser,Tessa,hi so how long should i leave the scalp oil on before i shampoo it out? do i need to massage it in first or just let it sit lol im kinda new to scalp treatments,READY TO REVIEW,,"Hi Tessa,
+
+Thanks for your question about the Green Tea Gel Cleanser.
+
+Directions for Green Tea Gel Cleanser: Lather a small amount with water and rinse. Avoid eyes.
+
+Let us know if there is anything else we can help with.",template
+Q-085,DSP-026,Citrus Glow Body Oil,Dev,hey is this balm actually cruelty free? like certified by someone official not just the brand saying so. i have a vegan friend who only buys from certified brands and i want to recommend it to her,READY TO REVIEW,,"Hi Dev,
+
+Thanks for your question about the Citrus Glow Body Oil.
+
+Full ingredient list for Citrus Glow Body Oil: Caprylic/Capric Triglyceride, Simmondsia Chinensis (Jojoba) Seed Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Citrus Limon (Lemon) Peel Oil, Parfum (Fragrance), Mica, Tocopherol, Limonene, Citral
+
+Let us know if there is anything else we can help with.",template
+Q-086,DSP-011,Vitamin C Brightening Serum,Lucia,does this balm hav lanolin in it? i am allergic to wool and lanolin usually makes my skin go red so i need to know before i order,NEEDS MERCHANT INPUT,"""wool"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Lucia,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+I don't see lanolin in the ingredient list for Vitamin C Brightening Serum.
+
+I don't see wool in the ingredient list for Vitamin C Brightening Serum.
+
+Full ingredient list for Vitamin C Brightening Serum: Aqua (Water), Ascorbic Acid, Glycerin, Ferulic Acid, Tocopherol, Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin
+
+[MERCHANT REQUIRED: allergen / cross-contamination information for Vitamin C Brightening Serum: is it made in a place with a chance of cross-contamination with lanolin, wool?]
+
+Let us know if there is anything else we can help with.",template
+Q-087,DSP-004,Calendula Healing Balm Light,Mina,Is there shea butter in this one? I have a tree nut allergy so I always check the label first. Just want to be sure before I buy it,REVIEW,Allergy question: check every statement before sending,"Hi Mina,
+
+Thanks for your question about the Calendula Healing Balm Light.
+
+Yes, Calendula Healing Balm Light contains shea butter: its ingredient list includes Butyrospermum Parkii (Shea) Butter.
+
+Full ingredient list for Calendula Healing Balm Light: Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Cera Alba (Beeswax), Calendula Officinalis Flower Extract, Bisabolol, Tocopherol (Vitamin E)
+
+The allergen information for Calendula Healing Balm Light says: ""Made in a facility that also handles tree nuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-088,DSP-020,Daily Moisture Cream,Caleb,does the serum have retinol in it? I want to use it at night with my other stuff but i dont want to double up on retinoids if this already has one,READY TO REVIEW,,"Hi Caleb,
+
+Thanks for your question about the Daily Moisture Cream.
+
+I don't see retinol in the ingredient list for Daily Moisture Cream.
+
+Full ingredient list for Daily Moisture Cream: Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Cetearyl Alcohol, Butyrospermum Parkii (Shea) Butter, Niacinamide, Parfum (Fragrance), Phenoxyethanol
+
+Let us know if there is anything else we can help with.",template
+Q-089,DSP-029,Kaolin Clay Mask,Esther,Does the cream ship to Canada? I was hoping to get it this week for my sister's birthday so if it takes forever I might just wait,READY TO REVIEW,,"Hi Esther,
+
+Thanks for your question about the Kaolin Clay Mask.
+
+About Kaolin Clay Mask: A creamy clay mask with kaolin and willow bark that soaks up excess oil. Skin feels clean and calm without the tight feeling.
+
+Let us know if there is anything else we can help with.",template
+Q-090,DSP-013,Rosehip Night Serum,Ruth,is there niacinamide in the cleanser? i saw it on another brand and was wondering if this one has it too but the ingredients part was hard to read on my phone,READY TO REVIEW,,"Hi Ruth,
+
+Thanks for your question about the Rosehip Night Serum.
+
+I don't see niacinamide in the ingredient list for Rosehip Night Serum.
+
+Full ingredient list for Rosehip Night Serum: Rosa Canina (Rosehip) Fruit Oil, Prunus Amygdalus Dulcis (Sweet Almond) Oil, Squalane, Bakuchiol, Daucus Carota Sativa (Carrot) Seed Oil, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-091,DSP-033,Witch Hazel Toner,Idris,"Hi, quick one before I order. How many pumps of this do I use each morning and each night? I have normal skin and I'm not sure if two pumps is too much for my face or if I should just use one.",READY TO REVIEW,,"Hi Idris,
+
+Thanks for your question about the Witch Hazel Toner.
+
+Directions for Witch Hazel Toner: Sweep over clean skin with a cotton pad once a day.
+
+Let us know if there is anything else we can help with.",template
+Q-092,DSP-017,Gentle Cream Cleanser,Sana,hey so my skin is really sensitive and i get reactions sometimes. what essential oils are actually in the scent? is it just one or a blend of a few? i dont want to buy it and break out again,REVIEW,"""essential oils"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Sana,
+
+Thanks for your question about the Gentle Cream Cleanser.
+
+I don't see essential oils in the ingredient list for Gentle Cream Cleanser.
+
+Full ingredient list for Gentle Cream Cleanser: Aqua (Water), Glycerin, Cetearyl Alcohol, Helianthus Annuus (Sunflower) Seed Oil, Glyceryl Stearate, Allantoin, Potassium Sorbate
+
+The allergen information for Gentle Cream Cleanser says: ""Fragrance-free. Made in a facility that also handles tree nuts.""
+
+Let us know if there is anything else we can help with.",template
+Q-093,DSP-006,Lavender Sleep Balm,Felix,"If this balm irritates my skin after a few days, can I send it back for a refund? I'm not sure how long I'd have to return it or whether the jar has to be unopened for it to count.",READY TO REVIEW,,"Hi Felix,
+
+Thanks for your question about the Lavender Sleep Balm.
+
+Directions for Lavender Sleep Balm: Rub a little onto wrists, temples and the back of the neck before bed. Avoid eyes.
+
+Let us know if there is anything else we can help with.",template
+Q-094,DSP-024,Sensitive Skin Cream,Noor,"Is the 100ml bottle actually better value per ml than the 30ml one? I want to work out the cost per ml before I pick, because the 30ml is way cheaper upfront but I'm not sure it works out.",NEEDS MERCHANT INPUT,,"Hi Noor,
+
+Thanks for your question about the Sensitive Skin Cream.
+
+Sensitive Skin Cream is listed at 50 ml for $28.00.
+
+I don't see a 100 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 100 ml size of Sensitive Skin Cream available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-095,DSP-039,Wind-Down Gift Set,Gabe,"Hi! I'm checking labels because I react to some humectants. Does this moisturiser contain glycerin? I can't see it clearly in the ingredients and I'd rather ask before I buy it, thanks",READY TO REVIEW,,"Hi Gabe,
+
+Thanks for your question about the Wind-Down Gift Set.
+
+I don't see glycerin in the ingredient list for Wind-Down Gift Set.
+
+Full ingredient list for Wind-Down Gift Set: Prunus Amygdalus Dulcis (Sweet Almond) Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Cera Alba (Beeswax), Cocos Nucifera (Coconut) Oil, Ricinus Communis (Castor) Seed Oil, Butyrospermum Parkii (Shea) Butter, Helianthus Annuus (Sunflower) Seed Oil, Vitis Vinifera (Grape) Seed Oil, Lavandula Angustifolia (Lavender) Oil, Rosa Canina (Rosehip) Fruit Oil, Rosa Damascena Flower Oil, Calendula Officinalis Flower Extract, Parfum (Fragrance), Tocopherol, Linalool, Citronellol, Geraniol
+
+Let us know if there is anything else we can help with.",template
+Q-096,DSP-002,Arnica Muscle Balm,Wren,"my son has a tree nut allergy so i need to know, is this balm safe for him? does it get made anywhere near nuts or is it just the ingredients? please reply asap thanks",NEEDS MERCHANT INPUT,"Broad allergen term ""nut"": confirm which ingredients count | Allergy question: check every statement before sending","Hi Wren,
+
+Thanks for your question about the Arnica Muscle Balm.
+
+I don't see any common nut ingredients in the ingredient list for Arnica Muscle Balm.
+
+Full ingredient list for Arnica Muscle Balm: Helianthus Annuus (Sunflower) Seed Oil, Cera Alba (Beeswax), Arnica Montana Flower Extract, Menthol, Zingiber Officinale (Ginger) Root Oil, Camphor, Tocopherol, Limonene
+
+The allergen information for Arnica Muscle Balm says: ""Contains menthol and camphor. Patch test before first use.""
+
+That statement does not say whether Arnica Muscle Balm is made somewhere with a chance of cross-contamination with nut.
+
+[MERCHANT REQUIRED: cross-contamination information for nut]
+
+Let us know if there is anything else we can help with.",template
+Q-097,DSP-010,Tinted Berry Lip Balm,Ivy,"hi, is this balm ok for her 6 month old baby lips? she gets dry lips and i'm wondering if it's gentle enough for infants or if i should wait. thanks in advance x",NEEDS MERCHANT INPUT,,"Hi Ivy,
+
+Thanks for your question about the Tinted Berry Lip Balm.
+
+[MERCHANT REQUIRED: recommended age range for Tinted Berry Lip Balm (not on the product page)]
+
+Let us know if there is anything else we can help with.",template
+Q-098,DSP-035,Mineral Daily Sunscreen SPF 30,June,"is there lavender oil in the calming body oil? I'm after something with lavender for sleep, and also what size does it come in? I only see one option on the page",READY TO REVIEW,,"Hi June,
+
+Thanks for your question about the Mineral Daily Sunscreen SPF 30.
+
+I don't see lavender oil in the ingredient list for Mineral Daily Sunscreen SPF 30.
+
+Full ingredient list for Mineral Daily Sunscreen SPF 30: Zinc Oxide, Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Butyrospermum Parkii (Shea) Butter, Cetearyl Alcohol, Tocopherol, Phenoxyethanol
+
+Mineral Daily Sunscreen SPF 30 is listed at 50 ml for $28.00.
+
+Let us know if there is anything else we can help with.",template
+Q-099,DSP-040,Morning Routine Gift Set,Hugo,"hey quick q, if my order comes to over 40 dollars do you ship free? trying to figure out if i should add one more thing to my cart",READY TO REVIEW,,"Hi Hugo,
+
+Thanks for your question about the Morning Routine Gift Set.
+
+Morning Routine Gift Set is listed at Gentle Cream Cleanser 50 ml + Vitamin C Brightening Serum 15 ml + Mineral Daily Sunscreen SPF 30 30 ml for $48.00.
+
+Let us know if there is anything else we can help with.",template
+Q-100,DSP-007,Rose Lip Balm,Maya,"hi! does the balm have coconut oil in it? my daughter has a coconut allergy so i need to know if its safe for her before i buy, thanks",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Maya,
+
+Thanks for your question about the Rose Lip Balm.
+
+I don't see coconut oil in the ingredient list for Rose Lip Balm.
+
+Full ingredient list for Rose Lip Balm: Ricinus Communis (Castor) Seed Oil, Cera Alba (Beeswax), Butyrospermum Parkii (Shea) Butter, Rosa Canina (Rosehip) Fruit Oil, Rosa Damascena Flower Oil, Tocopherol, Citronellol, Geraniol
+
+The allergen information for Rose Lip Balm says: ""Contains shea butter.""
+
+That statement does not say whether Rose Lip Balm is made somewhere with a chance of cross-contamination with coconut oil.
+
+[MERCHANT REQUIRED: cross-contamination information for coconut oil]
+
+Let us know if there is anything else we can help with.",template
+Q-101,DSP-012,Jojoba Squalane Face Serum,Jonah,"Hey, does the lotion have vitamin E in it? I'm trying to find one with vit E for my dry skin, not sure if it's listed under a different name lol",READY TO REVIEW,,"Hi Jonah,
+
+Thanks for your question about the Jojoba Squalane Face Serum.
+
+Yes, Jojoba Squalane Face Serum contains vitamin E: its ingredient list includes Tocopherol (Vitamin E).
+
+Full ingredient list for Jojoba Squalane Face Serum: Squalane, Simmondsia Chinensis (Jojoba) Seed Oil, Bakuchiol, Bisabolol, Tocopherol (Vitamin E), Ascorbyl Palmitate
+
+Let us know if there is anything else we can help with.",template
+Q-102,DSP-022,Whipped Shea Body Butter,Rosa,Is the cream nut-free? I have a tree nut allergy and I saw something about may contain traces on the label. Is it safe for me to use?,NEEDS MERCHANT INPUT,"Broad allergen term ""nut"": confirm which ingredients count | Allergy question: check every statement before sending","Hi Rosa,
+
+Thanks for your question about the Whipped Shea Body Butter.
+
+For nuts: the ingredient list for Whipped Shea Body Butter includes Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil.
+
+Full ingredient list for Whipped Shea Body Butter: Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Theobroma Cacao (Cocoa) Seed Butter, Simmondsia Chinensis (Jojoba) Seed Oil, Citrus Aurantium Dulcis (Orange) Peel Oil, Tocopherol, Limonene
+
+The allergen information for Whipped Shea Body Butter says: ""Contains coconut oil and shea butter.""
+
+That statement does not say whether Whipped Shea Body Butter is made somewhere with a chance of cross-contamination with nut.
+
+[MERCHANT REQUIRED: cross-contamination information for nut]
+
+Let us know if there is anything else we can help with.",template
+Q-103,DSP-015,Hyaluronic Hydration Serum,Leila,how long does the 30ml last if i use it every night? trying to figure out if its worth it vs the bigger one,READY TO REVIEW,,"Hi Leila,
+
+Thanks for your question about the Hyaluronic Hydration Serum.
+
+Directions for Hyaluronic Hydration Serum: Apply to damp skin and follow with moisturizer.
+
+Hyaluronic Hydration Serum is listed at 30 ml for $26.00.
+
+Let us know if there is anything else we can help with.",template
+Q-104,DSP-031,Oat Calming Mask,Tobias,What's the price on this and do you have it in 60ml too? I only see the small one on the page but wondering if the bigger size is in the same formula,NEEDS MERCHANT INPUT,,"Hi Tobias,
+
+Thanks for your question about the Oat Calming Mask.
+
+Oat Calming Mask is listed at 75 ml for $20.00.
+
+I don't see a 60 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 60 ml size of Oat Calming Mask available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-105,DSP-009,Vanilla Honey Lip Balm,Chloe,"does this hav lanolin in it, i am allergic to wool so need to check before i order, is it the same formula as the lip one thx",NEEDS MERCHANT INPUT,"""wool"" is not in the alias table; it could be hidden under a different ingredient name. Check before sending | Allergy question: check every statement before sending","Hi Chloe,
+
+Thanks for your question about the Vanilla Honey Lip Balm.
+
+I don't see lanolin in the ingredient list for Vanilla Honey Lip Balm.
+
+I don't see wool in the ingredient list for Vanilla Honey Lip Balm.
+
+Full ingredient list for Vanilla Honey Lip Balm: Cera Alba (Beeswax), Mel (Honey), Prunus Armeniaca (Apricot) Kernel Oil, Butyrospermum Parkii (Shea) Butter, Vanilla Planifolia Fruit Extract, Tocopherol
+
+The allergen information for Vanilla Honey Lip Balm says: ""Contains honey and beeswax.""
+
+That statement does not say whether Vanilla Honey Lip Balm is made somewhere with a chance of cross-contamination with lanolin, wool.
+
+[MERCHANT REQUIRED: cross-contamination information for lanolin, wool]
+
+Let us know if there is anything else we can help with.",template
+Q-106,DSP-004,Calendula Healing Balm Light,Amir,"Hi, I'm pregnant and wondering if this serum is safe to use during pregnancy? Not sure what's in it and my doctor said to check with the seller first",READY TO REVIEW,,"Hi Amir,
+
+Thanks for your question about the Calendula Healing Balm Light.
+
+About Calendula Healing Balm Light: The lighter, whipped version of our Calendula Healing Balm. Same calendula infusion with less weight, so it sinks in fast and works on faces and on hands that need to type straight after.
+
+Let us know if there is anything else we can help with.",template
+Q-107,DSP-018,Green Tea Gel Cleanser,Nkechi,Is your brand cruelty-free certified? If so which body certified it? I only buy from companies that don't test on animals so want to be sure,READY TO REVIEW,,"Hi Nkechi,
+
+Thanks for your question about the Green Tea Gel Cleanser.
+
+About Green Tea Gel Cleanser: A clear, fresh-scented gel cleanser with green tea and cucumber. It foams lightly and suits normal to oily skin.
+
+Let us know if there is anything else we can help with.",template
+Q-108,DSP-027,Baby Massage Oil,Ben,"Hey, does the fragrance in this balm have linalool in it specifically? I've got a thing about certain essential oils and I'd rather ask than guess. The listing just says parfum.",READY TO REVIEW,,"Hi Ben,
+
+Thanks for your question about the Baby Massage Oil.
+
+I don't see linalool in the ingredient list for Baby Massage Oil.
+
+I don't see fragrance in the ingredient list for Baby Massage Oil.
+
+Full ingredient list for Baby Massage Oil: Helianthus Annuus (Sunflower) Seed Oil, Caprylic/Capric Triglyceride, Calendula Officinalis Flower Extract, Chamomilla Recutita (Matricaria) Flower Extract, Squalane, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-109,DSP-011,Vitamin C Brightening Serum,Sofia,Is shea butter in this one? My friend has a reaction to shea so I'm trying to check before I buy it for her. Sorry if that's a dumb question,READY TO REVIEW,,"Hi Sofia,
+
+Thanks for your question about the Vitamin C Brightening Serum.
+
+I don't see shea butter in the ingredient list for Vitamin C Brightening Serum.
+
+Full ingredient list for Vitamin C Brightening Serum: Aqua (Water), Ascorbic Acid, Glycerin, Ferulic Acid, Tocopherol, Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin
+
+Let us know if there is anything else we can help with.",template
+Q-110,DSP-025,Sweet Almond Body Oil,Grant,When is the 30ml balm going to be back in stock? I missed it twice now and would really like to order one before the holidays thanks,NEEDS MERCHANT INPUT,,"Hi Grant,
+
+Thanks for your question about the Sweet Almond Body Oil.
+
+Directions for Sweet Almond Body Oil: Smooth onto damp skin after a bath or shower.
+
+Sweet Almond Body Oil is listed at 100 ml for $26.00.
+
+I don't see a 30 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 30 ml size of Sweet Almond Body Oil available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-111,DSP-036,Tinted Mineral Sunscreen SPF 30,Ines,How often should I put this on if my skin is really dry? Like once a day or more? I have it on my hands and elbows mostly,READY TO REVIEW,,"Hi Ines,
+
+Thanks for your question about the Tinted Mineral Sunscreen SPF 30.
+
+Directions for Tinted Mineral Sunscreen SPF 30: Apply as the last skincare step. Reapply at least every 2 hours.
+
+Let us know if there is anything else we can help with.",template
+Q-112,DSP-014,Niacinamide Clarifying Serum,Malik,"Does this product contain any tree nuts at all? I need to know for my son. He's allergic to walnuts and cashews, so even trace stuff matters to us.",NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Malik,
+
+Thanks for your question about the Niacinamide Clarifying Serum.
+
+I don't see walnut in the ingredient list for Niacinamide Clarifying Serum.
+
+I don't see cashew in the ingredient list for Niacinamide Clarifying Serum.
+
+Full ingredient list for Niacinamide Clarifying Serum: Aqua (Water), Niacinamide, Zinc PCA, Glycerin, Pentylene Glycol, Xanthan Gum, Phenoxyethanol
+
+The allergen information for Niacinamide Clarifying Serum says: ""Free from fragrance and essential oils.""
+
+That statement does not say whether Niacinamide Clarifying Serum is made somewhere with a chance of cross-contamination with walnut, cashew.
+
+[MERCHANT REQUIRED: cross-contamination information for walnut, cashew]
+
+Let us know if there is anything else we can help with.",template
+Q-113,DSP-023,Aloe Gel Moisturizer,Hannah,hey is vitamin C in this serum? saw the word ascorbyl somewhere and wasnt sure if thats the same thing. want it for dark spots,READY TO REVIEW,,"Hi Hannah,
+
+Thanks for your question about the Aloe Gel Moisturizer.
+
+I don't see vitamin C in the ingredient list for Aloe Gel Moisturizer.
+
+Full ingredient list for Aloe Gel Moisturizer: Aloe Barbadensis Leaf Juice, Aqua (Water), Glycerin, Sodium Hyaluronate, Cucumis Sativus (Cucumber) Fruit Extract, Xanthan Gum, Phenoxyethanol
+
+Let us know if there is anything else we can help with.",template
+Q-114,DSP-006,Lavender Sleep Balm,Wei,"What's the price on the 50ml bottle? The listing shows a couple of sizes and I can't tell which one is which, I need the 50ml specifically.",NEEDS MERCHANT INPUT,,"Hi Wei,
+
+Thanks for your question about the Lavender Sleep Balm.
+
+Lavender Sleep Balm is listed at 30 g for $20.00.
+
+I don't see a 50 ml size listed on its product page.
+
+[MERCHANT REQUIRED: is a 50 ml size of Lavender Sleep Balm available, and at what price?]
+
+Let us know if there is anything else we can help with.",template
+Q-115,DSP-029,Kaolin Clay Mask,Kofi,If the balm irritates my skin do I get a refund? I've only used it twice and my face is red. Is there a return policy I can use here?,READY TO REVIEW,,"Hi Kofi,
+
+Thanks for your question about the Kaolin Clay Mask.
+
+Directions for Kaolin Clay Mask: Spread a thin layer on clean skin. Leave 10 minutes and rinse.
+
+Let us know if there is anything else we can help with.",template
+Q-116,DSP-019,Charcoal Cleansing Bar,Mariam,hi do you ship this to canada? i'm in toronto and want to order it for my sister before the holidays and wondering if shipping is available there yet,READY TO REVIEW,,"Hi Mariam,
+
+Thanks for your question about the Charcoal Cleansing Bar.
+
+About Charcoal Cleansing Bar: A solid face and body bar with activated charcoal and kaolin clay. It gives a deep clean feel with zero plastic packaging.
+
+Let us know if there is anything else we can help with.",template
+Q-117,DSP-033,Witch Hazel Toner,Felix,does this one have almond in it? i dont know the fancy latin names so just tell me if almond is in there or not lol plz,READY TO REVIEW,,"Hi Felix,
+
+Thanks for your question about the Witch Hazel Toner.
+
+I don't see almond in the ingredient list for Witch Hazel Toner.
+
+Full ingredient list for Witch Hazel Toner: Hamamelis Virginiana (Witch Hazel) Water, Aqua (Water), Glycerin, Salicylic Acid, Panthenol, Parfum (Fragrance), Sodium Benzoate
+
+Let us know if there is anything else we can help with.",template
+Q-118,DSP-002,Arnica Muscle Balm,Lucia,Is the cream made on the same production line as peanut products? my son has a peanut allergy and I need to know before I buy it for him,NEEDS MERCHANT INPUT,Allergy question: check every statement before sending,"Hi Lucia,
+
+Thanks for your question about the Arnica Muscle Balm.
+
+I don't see peanut in the ingredient list for Arnica Muscle Balm.
+
+Full ingredient list for Arnica Muscle Balm: Helianthus Annuus (Sunflower) Seed Oil, Cera Alba (Beeswax), Arnica Montana Flower Extract, Menthol, Zingiber Officinale (Ginger) Root Oil, Camphor, Tocopherol, Limonene
+
+The allergen information for Arnica Muscle Balm says: ""Contains menthol and camphor. Patch test before first use.""
+
+That statement does not say whether Arnica Muscle Balm is made somewhere with a chance of cross-contamination with peanut.
+
+[MERCHANT REQUIRED: cross-contamination information for peanut]
+
+Let us know if there is anything else we can help with.",template
+Q-119,DSP-038,Sport Sunscreen Stick SPF 50,Oscar,Is this paraben-free? And what preservatives does it use? I'm trying to avoid parabens in all my skincare right now so I want to be sure,READY TO REVIEW,,"Hi Oscar,
+
+Thanks for your question about the Sport Sunscreen Stick SPF 50.
+
+I don't see parabens in the ingredient list for Sport Sunscreen Stick SPF 50.
+
+Full ingredient list for Sport Sunscreen Stick SPF 50: Zinc Oxide, Cera Alba (Beeswax), Ricinus Communis (Castor) Seed Oil, Cocos Nucifera (Coconut) Oil, Butyrospermum Parkii (Shea) Butter, Tocopherol
+
+Let us know if there is anything else we can help with.",template
+Q-120,DSP-021,Ceramide Barrier Cream,Yara,Should I do a patch test first before using this on my face? It's my first time with a balm like this and my skin gets irritated easily,READY TO REVIEW,,"Hi Yara,
+
+Thanks for your question about the Ceramide Barrier Cream.
+
+Directions for Ceramide Barrier Cream: Apply a pea-sized amount to clean skin at night or whenever skin feels tight.
+
+Let us know if there is anything else we can help with.",template
